@@ -1,0 +1,46 @@
+1. Tại sao trước khi bắt đầu một dự án, việc chọn kiến trúc lại là bước sống còn?
+
+Định hướng phát triển hệ thống: Kiến trúc giống như bản thiết kế của một tòa nhà, giúp nhóm phát triển hình dung rõ ràng cách các thành phần tương tác.
+
+Giảm rủi ro dài hạn: Một hệ thống không có kiến trúc rõ ràng dễ dẫn đến mã nguồn rối rắm, khó bảo trì, và chi phí sửa chữa cao.
+
+Đáp ứng yêu cầu phi chức năng: Các yếu tố như hiệu năng, bảo mật, khả năng mở rộng chỉ có thể đảm bảo nếu kiến trúc được thiết kế ngay từ đầu.
+
+Tạo lợi thế cạnh tranh: Startup có thể ra mắt nhanh nhưng vẫn cần nền tảng vững chắc để mở rộng khi có nhiều người dùng.
+
+
+2. Liệt kê các loại kiến trúc phần mềm mà bạn biết (Ít nhất 3 loại).
+
+Kiến trúc phân lớp (Layered Architecture): Chia hệ thống thành các tầng (presentation, business, data), dễ quản lý nhưng có thể hạn chế hiệu năng khi mở rộng.
+
+Kiến trúc microservices: Hệ thống gồm nhiều dịch vụ nhỏ, độc lập, dễ mở rộng và triển khai nhanh, nhưng phức tạp trong quản lý.
+
+Kiến trúc hướng dịch vụ (SOA): Các dịch vụ chia sẻ qua bus thông điệp, phù hợp cho hệ thống lớn, nhưng cần đầu tư hạ tầng.
+
+Kiến trúc client-server: Phân chia rõ ràng giữa máy chủ và máy khách, đơn giản nhưng có thể gặp vấn đề khi số lượng người dùng tăng.
+
+
+3. Hãy liệt kê và giải thích các thuộc tính chất lượng (Quality Attributes) của phần mềm (Ví dụ: Scalability, Availability, Maintainability...).
+
+Scalability: Khả năng mở rộng hệ thống khi số lượng người dùng hoặc dữ liệu tăng.
+
+Availability: Đảm bảo hệ thống luôn sẵn sàng, giảm thiểu downtime.
+
+Maintainability: Dễ dàng sửa lỗi, nâng cấp, và thêm tính năng mới.
+
+Security: Bảo vệ dữ liệu và ngăn chặn truy cập trái phép.
+
+Performance: Đáp ứng nhanh chóng các yêu cầu của người dùng.
+
+Usability: Giao diện dễ dùng, trải nghiệm người dùng tốt.
+
+Reliability: Hệ thống hoạt động ổn định, ít lỗi.
+
+
+4. Mối quan hệ giữa "Kiến trúc tốt" và "Sự thành công của dự án".
+
+Kiến trúc tốt = nền móng vững chắc: Giúp hệ thống dễ mở rộng, giảm chi phí bảo trì.
+
+Đáp ứng yêu cầu thị trường: Startup có thể ra mắt nhanh nhưng vẫn đảm bảo khả năng phát triển lâu dài.
+
+Tăng độ tin cậy và uy tín: Người dùng tin tưởng hơn khi hệ thống ổn định, bảo mật và hiệu năng cao.
